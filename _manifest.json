@@ -1,0 +1,47 @@
+{
+  "manifest_version": 2,
+  "version": "1.2.0",
+  "name": "TwoCat SCP-CN 资料室",
+  "description": "面向 SCP 中文分部的结构化查询、排行榜、作者与投票画像、页面配图、讨论区和草稿审阅，并支持将自然语言请求编排为受控多步研究。",
+  "author": {
+    "name": "MaiBot 第三方插件",
+    "url": "https://github.com/ZXLQ114514/TwoCat-Maibot"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/ZXLQ114514/TwoCat-Maibot",
+    "homepage": "https://github.com/ZXLQ114514/TwoCat-Maibot",
+    "documentation": "https://github.com/ZXLQ114514/TwoCat-Maibot#readme",
+    "issues": "https://github.com/ZXLQ114514/TwoCat-Maibot/issues"
+  },
+  "host_application": {
+    "min_version": "1.0.0",
+    "max_version": "1.99.99"
+  },
+  "sdk": {
+    "min_version": "2.5.2",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [],
+  "capabilities": [
+    "send.text",
+    "send.image",
+    "llm.generate"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "locales_path": "_locales",
+    "supported_locales": [
+      "zh-CN"
+    ]
+  },
+  "plugin_type": "extension",
+  "display": {
+    "icon": {
+      "type": "lucide",
+      "value": "database-search",
+      "background": "#0F766E"
+    }
+  },
+  "id": "third-party.twocat"
+}

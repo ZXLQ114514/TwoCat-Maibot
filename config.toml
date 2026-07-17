@@ -1,0 +1,122 @@
+# TwoCat SCP-CN 资料室 - 默认配置
+
+[plugin]
+# 是否启用 TwoCat 插件
+enabled = true
+
+# 配置文件版本
+config_version = "1.2.0"
+
+
+[network]
+# 访问 SCPPER 公开接口的超时时间，单位：秒
+timeout_seconds = 15
+
+# 短暂网络错误时的总尝试次数
+retry_attempts = 2
+
+# 单次接口响应最多读取的字节数
+max_response_bytes = 4194304
+
+
+[query]
+# 常规结构化查询最多展示多少个页面
+max_page_results = 10
+
+# 单次结构化查询最多交叉核验多少个页面详情
+max_cross_validate_pages = 20
+
+# 项目等级分布统计最多读取多少个页面详情
+max_distribution_pages = 80
+
+# 页面阅读工具返回的最大正文长度
+max_page_content_length = 12000
+
+# 单次讨论区阅读最多读取多少个主题
+max_discussion_threads = 2
+
+# 每个讨论主题最多展示多少条最新评论
+max_discussion_posts = 12
+
+# 每条讨论回复最多展示多少个字符
+max_discussion_post_length = 900
+
+# 投票画像一次最多读取多少条原始投票记录
+max_vote_records = 500
+
+# 投票画像中最多反查多少个已投页面的标签
+max_vote_tag_samples = 50
+
+# 投票候选推荐最多展示多少个页面
+max_prediction_candidates = 5
+
+# 作者画像中最多展示多少篇代表作
+max_author_works = 10
+
+# 站内排行榜最多展示多少名作者
+max_ranking_results = 20
+
+# 近期页面查询最多展示多少个页面
+max_recent_page_results = 20
+
+# 首个修订记录和数据库版本时间相差多少天时，标记为疑似批量同步
+batch_sync_gap_days = 30
+
+
+[image]
+# 单页最多列出多少张配图
+max_image_list = 12
+
+# 一次最多发送多少张配图到当前聊天流
+max_image_send_count = 3
+
+# 单张图片最大下载大小，单位：字节
+max_image_bytes = 8388608
+
+# 是否尝试调用宿主视觉模型描述页面配图
+enable_vision_description = true
+
+# 视觉模型名称；留空时由宿主选择默认模型
+vision_model = ""
+
+# 单次描述最多处理多少张图片
+max_image_description_count = 3
+
+# 单张图片描述的最大输出长度
+max_image_description_length = 800
+
+
+[guidance]
+# 审稿或规则问题时是否读取官方指导页交叉核验
+enabled = true
+
+# 单次最多引用多少个官方指导页
+max_sources = 3
+
+# 每个官方指导页最多附带多少字符的核对摘录
+max_excerpt_length = 1200
+
+
+[review]
+# 草稿点评时最多分析多少个字符，超出部分会明确提示未纳入分析
+max_draft_length = 30000
+
+
+[natural_research]
+# 是否启用将完整自然语言请求编排为多步查询的入口
+enabled = true
+
+# 研究规划模型名称；留空时使用宿主默认模型
+planner_model = ""
+
+# 单次自然语言请求最多执行多少个研究步骤
+max_steps = 5
+
+# 自然语言研究工具返回的最大字符数
+max_context_length = 24000
+
+# 重写建议最多交叉阅读多少篇低分候选作品
+max_rewrite_candidates = 3
+
+# 重写建议候选的最少投票数，避免小样本偶然波动
+min_rewrite_vote_count = 5
