@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "name": "TwoCat SCP-CN 资料室",
   "description": "面向 SCP 中文分部的结构化查询、排行榜、作者与投票画像、页面配图、讨论区和草稿审阅，并支持将自然语言请求编排为受控多步研究。",
   "author": {

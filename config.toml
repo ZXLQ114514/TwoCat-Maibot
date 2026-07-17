@@ -5,7 +5,7 @@
 enabled = true
 
 # 配置文件版本
-config_version = "1.2.0"
+config_version = "1.2.1"
 
 
 [network]
@@ -76,7 +76,7 @@ max_image_bytes = 8388608
 # 是否尝试调用宿主视觉模型描述页面配图
 enable_vision_description = true
 
-# 视觉模型名称；留空时由宿主选择默认模型
+# 视觉任务名；留空时使用宿主 vlm 任务
 vision_model = ""
 
 # 单次描述最多处理多少张图片
@@ -106,7 +106,7 @@ max_draft_length = 30000
 # 是否启用将完整自然语言请求编排为多步查询的入口
 enabled = true
 
-# 研究规划模型名称；留空时使用宿主默认模型
+# 研究规划任务名；留空时使用宿主 planner 任务
 planner_model = ""
 
 # 单次自然语言请求最多执行多少个研究步骤
